@@ -1,0 +1,17 @@
+body{
+    margin: 0;
+    background-color:#00660B;
+    color:#FFFFFF;
+}
+#header {
+    background-color:#00660B;
+    color:#ffffff;
+    text-align: center;
+    padding: 50px 20px;
+}
+#footer {
+    background-color:#00660B;
+    text-align: center;
+    padding: 40px 20px;
+    color: #FFFFFF;
+}
